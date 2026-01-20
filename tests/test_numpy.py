@@ -22,7 +22,7 @@ def vector2():
 def vector3():
     return Vector([8, 2])
 
-@pytest.fixture
+@pytest.fixtu
 def matrix1():
     return Matrix([[1, 2], [3, 4], [5, 6]])
 
